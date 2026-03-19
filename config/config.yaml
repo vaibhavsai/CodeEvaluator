@@ -1,0 +1,39 @@
+# Main application config. Injectable at runtime.
+# Override config_path when running from the project root, for example:
+#   python -m gandalf.main --config /path/to/custom_config.yaml
+
+# S3 storage
+s3:
+  bucket_name: my-submissions-bucket
+  prefix: submissions/
+
+# Extension to language mapping (injectable for LanguageDetector)
+extension_to_language:
+  .py: Python
+  .java: Java
+  .cpp: C++
+  .cc: C++
+  .cxx: C++
+  .c: C
+  .h: C
+  .hpp: C++
+  .cs: C#
+  .js: JavaScript
+  .ts: TypeScript
+  .go: Go
+  .rs: Rust
+  .rb: Ruby
+  .php: PHP
+  .swift: Swift
+  .kt: Kotlin
+  .scala: Scala
+
+# Phases to run (set false to skip, e.g. for debugging)
+phases:
+  phase0: true
+  phase1: true
+  phase2: true
+
+# Phase 1 clustering (higher threshold = stricter, fewer false positives)
+similarity_threshold: 0.75
+min_samples: 2

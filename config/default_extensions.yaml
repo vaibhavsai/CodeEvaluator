@@ -1,0 +1,24 @@
+# Extension to language mapping for language detection.
+# Injectable at runtime - override via config when running the application.
+extension_to_language:
+  .py: Python
+  .java: Java
+  .cpp: C++
+  .cc: C++
+  .cxx: C++
+  .c: C
+  .h: C
+  .hpp: C++
+  .hxx: C++
+  .cs: C#
+  .js: JavaScript
+  .ts: TypeScript
+  .tsx: TypeScript
+  .jsx: JavaScript
+  .go: Go
+  .rs: Rust
+  .rb: Ruby
+  .php: PHP
+  .swift: Swift
+  .kt: Kotlin
+  .scala: Scala
